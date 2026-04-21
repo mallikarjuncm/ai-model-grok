@@ -12,10 +12,11 @@ public class ChatService {
         this.chatClient = chatClient;
     }
 
-    public String askAI(String prompt) {
+    public String askAI(String sysPrompt, String message) {
 
         return chatClient.prompt()
-                .user(prompt)
+                .system(sysPrompt)   // ✅ works perfectly in Gemini
+                .user(message)
                 .call()
                 .content();
     }
