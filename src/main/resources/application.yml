@@ -1,0 +1,15 @@
+spring:
+  ai:
+    openai:
+      api-key: ${GROQ_API_KEY}
+      base-url: https://api.groq.com/openai
+      chat:
+        options:
+          model: llama-3.1-8b-instant
+
+  application:
+    name: ai-chat-model
+
+server:
+ port: 8080 
+                
