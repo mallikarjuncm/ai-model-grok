@@ -8,8 +8,8 @@
     <groupId>com.chat</groupId>
     <artifactId>ai-chat-model</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>ai-chat-model</name>
-    <description>Spring AI Google Gemini Chat Application</description>
+    <name>ai-chat-grok</name>
+    <description>Spring AI Grok Chat Application</description>
 
     <!-- ✅ Spring Boot Parent -->
     <parent>
@@ -40,12 +40,15 @@
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
-<dependency>
+    
+    <dependency>
     <groupId>org.springframework.ai</groupId>
-    <artifactId>spring-ai-starter-model-google-genai</artifactId>
-   <!-- <version>1.1.2</version> -->
-    <scope>compile</scope>
-</dependency>
+    <artifactId>spring-ai-starter-model-openai</artifactId>
+    </dependency>
+    <dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-webflux</artifactId>
+   </dependency>
 
         <!-- Optional: Lombok -->
         <dependency>

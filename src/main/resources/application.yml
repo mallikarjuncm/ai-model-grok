@@ -1,14 +1,14 @@
 spring:
   ai:
-    google:
-      genai:
-        api-key: ${GEMINI_API_KEY}
-        chat:
-          options:
-            model: gemini-3-flash-preview
-
+    openai:
+      api-key: ${GROQ_API_KEY}
+      base-url: ${GROQ_BASE_URL}
+      chat:
+        options:
+          model: ${GROQ_MODEL}
+        
   application:
-    name: ai-chat-model
+    name: ai-chat-grok
 
 server:
  port: 8080 
