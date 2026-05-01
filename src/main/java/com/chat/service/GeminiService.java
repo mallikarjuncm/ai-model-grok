@@ -1,17 +1,23 @@
 package com.chat.service;
 
 import lombok.extern.slf4j.Slf4j;
+
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import org.springframework.web.reactive.function.client.WebClient;
+
 import reactor.core.publisher.Mono;
 
 import java.util.List;
 import java.util.Map;
 
+import org.slf4j.Logger;
+
 @Service
 @Slf4j
 public class GeminiService {
+
+    Logger log = LoggerFactory.getLogger(GeminiService.class);
 
     private final WebClient webClient;
 
@@ -86,7 +92,8 @@ public class GeminiService {
 
             // ✅ Log response
             log.info("Gemini Response: {}", result);
-
+            
+          
             return result;
 
         } catch (Exception e) {
